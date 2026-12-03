@@ -5,6 +5,7 @@
 This website serves as my personal online portfolio. It includes a welcome message, information about me, my resume, and my future goals. The site provides a simple and professional way for visitors to learn more about my personal and professional journey.
 
 ## How to run it
+
 ### Run locally
 1. Download or clone the repository.
 2. Compile the Java program:
@@ -24,6 +25,10 @@ java WebsiteGenerator
 ### View online
 1. Visit the website through GitHub Pages:
    https://mlleverino.github.io/Maegan-Personal-Website/
+
+## Screenshot of my website!
+
+<img width="652" height="837" alt="image" src="https://github.com/user-attachments/assets/d212bba6-2782-4417-be83-926dc8cd6c23" />
 
 ## What I'd add next
 
