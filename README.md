@@ -1,8 +1,9 @@
 # Maegan Lleverino's Personal Website
+This website shares my background, experiences, resume, and goals, offering a glimpse into my personal and professional journey.
 
 ## What it does
 
-This website serves as my personal online portfolio. It includes a welcome message, information about me, my resume, and my future goals. The site provides a simple and professional way for visitors to learn more about my personal and professional journey.
+This website serves as my personal online portfolio. It includes a welcome message, information about me, my resume, and my future goals. The site provides a simple and professional way for visitors to learn more about my personal and professional journey. I can build upon this website as is develop my skills and experience.
 
 ## How to run it
 
